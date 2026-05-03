@@ -1,0 +1,76 @@
+{
+  "subjectCode": "MATH101",
+  "subjectName": "Mathematics",
+  "questions": [
+    {
+      "text": "What is the derivative of x^2?",
+      "type": "mcq",
+      "options": ["x", "2x", "x^2", "2"],
+      "correctAnswer": "2x",
+      "marks": 1
+    },
+    {
+      "text": "What is 15% of 200?",
+      "type": "mcq",
+      "options": ["15", "20", "30", "45"],
+      "correctAnswer": "30",
+      "marks": 1
+    },
+    {
+      "text": "Solve for x: 2x + 5 = 15",
+      "type": "mcq",
+      "options": ["5", "10", "15", "20"],
+      "correctAnswer": "5",
+      "marks": 1
+    },
+    {
+      "text": "What is the value of Pi to 2 decimal places?",
+      "type": "mcq",
+      "options": ["3.12", "3.14", "3.16", "3.18"],
+      "correctAnswer": "3.14",
+      "marks": 1
+    },
+    {
+      "text": "What is the square root of 144?",
+      "type": "mcq",
+      "options": ["10", "12", "14", "16"],
+      "correctAnswer": "12",
+      "marks": 1
+    },
+    {
+      "text": "Evaluate: 8 * 7",
+      "type": "mcq",
+      "options": ["54", "56", "58", "60"],
+      "correctAnswer": "56",
+      "marks": 1
+    },
+    {
+      "text": "What is the formula for the area of a circle?",
+      "type": "mcq",
+      "options": ["2*Pi*r", "Pi*r^2", "Pi*d", "2*r"],
+      "correctAnswer": "Pi*r^2",
+      "marks": 1
+    },
+    {
+      "text": "Is 2 a prime number?",
+      "type": "true_false",
+      "options": ["True", "False"],
+      "correctAnswer": "True",
+      "marks": 1
+    },
+    {
+      "text": "What is 10^3?",
+      "type": "mcq",
+      "options": ["100", "1000", "10000", "10"],
+      "correctAnswer": "1000",
+      "marks": 1
+    },
+    {
+      "text": "Find the hypotenuse of a right triangle with sides 3 and 4.",
+      "type": "mcq",
+      "options": ["5", "6", "7", "8"],
+      "correctAnswer": "5",
+      "marks": 1
+    }
+  ]
+}

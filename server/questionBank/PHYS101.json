@@ -1,0 +1,76 @@
+{
+  "subjectCode": "PHYS101",
+  "subjectName": "Physics",
+  "questions": [
+    {
+      "text": "What is the speed of light in vacuum?",
+      "type": "mcq",
+      "options": ["3x10^8 m/s", "3x10^5 m/s", "3x10^10 m/s", "3x10^6 m/s"],
+      "correctAnswer": "3x10^8 m/s",
+      "marks": 1
+    },
+    {
+      "text": "Newton's second law is defined as:",
+      "type": "mcq",
+      "options": ["F=ma", "E=mc^2", "v=u+at", "p=mv"],
+      "correctAnswer": "F=ma",
+      "marks": 1
+    },
+    {
+      "text": "What is the SI unit of Force?",
+      "type": "mcq",
+      "options": ["Joule", "Newton", "Pascal", "Watt"],
+      "correctAnswer": "Newton",
+      "marks": 1
+    },
+    {
+      "text": "Which particle carries a negative charge?",
+      "type": "mcq",
+      "options": ["Proton", "Neutron", "Electron", "Photon"],
+      "correctAnswer": "Electron",
+      "marks": 1
+    },
+    {
+      "text": "What is the acceleration due to gravity on Earth?",
+      "type": "mcq",
+      "options": ["8.9 m/s^2", "9.8 m/s^2", "10.5 m/s^2", "9.1 m/s^2"],
+      "correctAnswer": "9.8 m/s^2",
+      "marks": 1
+    },
+    {
+      "text": "Sound travels faster in water than in air.",
+      "type": "true_false",
+      "options": ["True", "False"],
+      "correctAnswer": "True",
+      "marks": 1
+    },
+    {
+      "text": "Who developed the theory of relativity?",
+      "type": "mcq",
+      "options": ["Isaac Newton", "Albert Einstein", "Galileo Galilei", "Niels Bohr"],
+      "correctAnswer": "Albert Einstein",
+      "marks": 1
+    },
+    {
+      "text": "What is the SI unit of power?",
+      "type": "mcq",
+      "options": ["Newton", "Joule", "Watt", "Volt"],
+      "correctAnswer": "Watt",
+      "marks": 1
+    },
+    {
+      "text": "Energy cannot be created or destroyed.",
+      "type": "true_false",
+      "options": ["True", "False"],
+      "correctAnswer": "True",
+      "marks": 1
+    },
+    {
+      "text": "What color of light has the longest wavelength?",
+      "type": "mcq",
+      "options": ["Blue", "Red", "Green", "Violet"],
+      "correctAnswer": "Red",
+      "marks": 1
+    }
+  ]
+}

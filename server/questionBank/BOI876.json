@@ -1,0 +1,40 @@
+{
+  "subjectCode": "BOI876",
+  "subjectName": "Blockchain",
+  "questions": [
+    {
+      "text": "Sample question 1 - Replace this with a real question",
+      "type": "mcq",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctAnswer": "Option A",
+      "marks": 1
+    },
+    {
+      "text": "Sample question 2 - Replace this with a real question",
+      "type": "mcq",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctAnswer": "Option B",
+      "marks": 1
+    },
+    {
+      "text": "Sample True/False question - Replace this",
+      "type": "true_false",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "marks": 1
+    }
+  ]
+}
